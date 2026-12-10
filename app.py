@@ -5,8 +5,7 @@ app = FastAPI()
 
 @app.get("/")
 def health():
-    return {"status": "running inside Docker"}
-
+    return {"status": "updated through CI/CD"}
 
 @app.get("/analyze")
 def analyze(text: str = "hello docker world"):
